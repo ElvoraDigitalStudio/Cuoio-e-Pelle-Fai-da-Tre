@@ -1,0 +1,194 @@
+<!doctype html>
+<html lang="it">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Cuoio e Pelle Fai da Tre. Un catalogo di creazioni artigianali in cuoio e pelle, dal banco di lavoro a Vinted.">
+  <meta name="theme-color" content="#f7f2e8">
+  <title>Cuoio e Pelle Fai da Tre · Bottega artigiana</title>
+  <link rel="icon" href="assets/marchio.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="stili.css">
+  <script src="script.js" defer></script>
+</head>
+<body id="inizio">
+  <svg xmlns="http://www.w3.org/2000/svg" class="symbol-bank" aria-hidden="true">
+    <symbol id="ic-arrow" viewBox="0 0 24 24"><path d="M4 12h15m-6-6 6 6-6 6"/></symbol>
+    <symbol id="ic-external" viewBox="0 0 24 24"><path d="M6 18 18 6M7 6h11v11"/></symbol>
+    <symbol id="ic-music" viewBox="0 0 24 24"><path d="M9 18V6l11-2v12M9 10l11-2"/><ellipse cx="6" cy="18" rx="3" ry="2"/><ellipse cx="17" cy="16" rx="3" ry="2"/></symbol>
+    <symbol id="ic-stitch" viewBox="0 0 24 24"><path d="M4 17 9 7m0 10 5-10m0 10 5-10"/></symbol>
+    <symbol id="ic-message" viewBox="0 0 24 24"><path d="M20 11.5a7.5 7.5 0 0 1-7.5 7.5H5l1.6-3.3a7.5 7.5 0 1 1 13.4-4.2Z"/><path d="M9 11.5h7"/></symbol>
+  </svg>
+  <a class="skip-link" href="#contenuto">Vai al contenuto</a>
+
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="#inizio" aria-label="Cuoio e Pelle Fai da Tre, inizio">
+        <span class="brand-line" aria-hidden="true"><span class="brand-cuoio">cuoio</span><span class="brand-e">e</span><span class="brand-pelle">pelle</span></span>
+        <span class="brand-tag" aria-hidden="true">fai da tre</span>
+      </a>
+      <nav class="nav" aria-label="Menu principale">
+        <a href="#catalogo">Catalogo</a>
+        <a href="#bottega">La bottega</a>
+        <a href="#contatti">Contatti</a>
+      </nav>
+      <div class="audio-control">
+        <audio id="musica" src="assets/vida-loca.mp3" preload="auto" loop></audio>
+        <button class="audio-button" id="audio-toggle" type="button" aria-label="Audio di sottofondo, Vida Loca" aria-pressed="false" hidden>
+          <svg class="icon" aria-hidden="true"><use href="#ic-music"/></svg>
+          <span id="audio-label" aria-hidden="true">Audio spento</span>
+        </button>
+        <div class="audio-panel" id="audio-panel" hidden>
+          <p id="audio-status" role="status"></p>
+          <a class="text-link" href="https://www.youtube.com/watch?v=njFbNeGuPQQ" target="_blank" rel="noopener">Ascolta Vida Loca su YouTube <svg class="icon" aria-hidden="true"><use href="#ic-external"/></svg></a>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main id="contenuto">
+    <section class="wrap hero" aria-labelledby="hero-title">
+      <div class="hero-copy">
+        <p class="kicker"><span></span>Bottega artigiana · Cuoio e pelle</p>
+        <h1 id="hero-title">Il cuoio prende <em>forma.</em></h1>
+        <p class="hero-intro">Dal primo taglio all’ultimo punto. Creazioni in cuoio e pelle, lavorate a mano per accompagnarti ogni giorno.</p>
+        <div class="actions">
+          <a class="button primary" href="#catalogo">Esplora il catalogo <svg class="icon" aria-hidden="true"><use href="#ic-arrow"/></svg></a>
+          <a class="button outline" href="https://www.vinted.it/member/3124026092">Visita Vinted <svg class="icon" aria-hidden="true"><use href="#ic-external"/></svg></a>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="assets/banco.jpg" alt="Mani che passano il filo chiaro in un pannello di cuoio castano" width="512" height="512" fetchpriority="high">
+        <figcaption><span>01 / Il banco di lavoro</span><span>Foto illustrativa</span></figcaption>
+        <span class="hero-mark" aria-hidden="true"><svg class="icon"><use href="#ic-stitch"/></svg></span>
+      </figure>
+    </section>
+
+    <section class="catalog section" id="catalogo" aria-labelledby="catalog-title">
+      <div class="wrap">
+        <p class="kicker"><span></span>01 / Il catalogo</p>
+        <div class="section-head">
+          <div>
+            <h2 id="catalog-title">Le creazioni</h2>
+            <p>Borse e piccoli accessori. Per disponibilità e acquisti, visita il profilo Vinted.</p>
+          </div>
+          <div class="filters" aria-label="Filtra il catalogo" role="group" hidden>
+            <button type="button" data-filter="tutti" aria-pressed="true">Tutti</button>
+            <button type="button" data-filter="foto" aria-pressed="false">Foto</button>
+            <button type="button" data-filter="video" aria-pressed="false">Video</button>
+          </div>
+        </div>
+        <p class="visually-hidden" id="catalog-status" role="status"></p>
+        <div class="product-grid" id="prodotti">
+          <!-- Duplica una scheda per aggiungere un prodotto. Usa il link diretto
+               del suo annuncio Vinted al posto di #contatti quando disponibile. -->
+          <article class="product" data-media="foto">
+            <div class="product-image">
+              <img src="assets/pochette-bianca.png" alt="Pochette bianca lucida con chiusura a zip e cuciture a contrasto, su lino beige" width="1199" height="1312" loading="lazy">
+              <span class="tag">Piccola pelletteria</span>
+            </div>
+            <div class="product-copy">
+              <h3>Pochette Bianca</h3>
+              <p>Una linea essenziale, finitura bianca lucida e chiusura a zip, con cuciture a contrasto.</p>
+              <a class="text-link" href="#contatti" aria-label="Chiedi informazioni sulla Pochette Bianca">Chiedi informazioni <svg class="icon" aria-hidden="true"><use href="#ic-arrow"/></svg></a>
+            </div>
+          </article>
+          <article class="product" data-media="foto">
+            <div class="product-image">
+              <img src="assets/borsa-avorio.jpeg" alt="Borsa color avorio con doppi manici, bordo a fantasia rettile e rivetti dorati, su lino beige" width="1199" height="1312" loading="lazy">
+              <span class="tag">Borse</span>
+            </div>
+            <div class="product-copy">
+              <h3>Borsa Avorio</h3>
+              <p>Linee pulite, doppi manici e dettagli dorati. Il bordo a fantasia rettile aggiunge un contrasto delicato al colore avorio.</p>
+              <a class="text-link" href="#contatti" aria-label="Chiedi informazioni sulla Borsa Avorio">Chiedi informazioni</a>
+            </div>
+          </article>
+          <article class="product" data-media="foto">
+            <div class="product-image">
+              <img src="assets/borsa-rossa.jpeg" alt="Borsa rossa con doppi manici, tasca frontale con zip e chiusura superiore, su lino beige" width="1199" height="1312" loading="lazy">
+              <span class="tag">Borse</span>
+            </div>
+            <div class="product-copy">
+              <h3>Borsa Rossa</h3>
+              <p>Rosso intenso e superficie a grana visibile, con doppi manici, chiusura superiore a zip e una pratica tasca frontale.</p>
+              <a class="text-link" href="#contatti" aria-label="Chiedi informazioni sulla Borsa Rossa">Chiedi informazioni</a>
+            </div>
+          </article>
+          <article class="product" data-media="foto">
+            <div class="product-image">
+              <img src="assets/borsa-miele.jpeg" alt="Borsa color miele con trama effetto coccodrillo, doppi manici e dettagli neri, su lino beige" width="1312" height="1199" loading="lazy">
+              <span class="tag">Borse</span>
+            </div>
+            <div class="product-copy">
+              <h3>Borsa Miele</h3>
+              <p>Una tonalità calda e una trama effetto coccodrillo, con doppi manici e dettagli neri a contrasto.</p>
+              <a class="text-link" href="#contatti" aria-label="Chiedi informazioni sulla Borsa Miele">Chiedi informazioni</a>
+            </div>
+          </article>
+          <article class="product product-video" data-media="video">
+            <div class="video-frame">
+              <video controls playsinline preload="none" poster="assets/finitura.jpg" src="assets/dal-banco.mp4" aria-label="Dal banco di lavoro, video illustrativo senza audio" aria-describedby="video-desc">
+                <a href="assets/dal-banco.mp4">Scarica il video illustrativo</a>
+              </video>
+              <p class="video-error" role="status" hidden>Video non disponibile.</p>
+            </div>
+            <div class="product-copy">
+              <p class="kicker"><span></span>Video illustrativo · 9 secondi</p>
+              <h3>Dal banco di lavoro</h3>
+              <p id="video-desc">Tre dettagli del mestiere: la scelta del cuoio, la cucitura a mano e la levigatura del bordo.</p>
+              <a class="text-link" href="#bottega">Scopri la lavorazione <svg class="icon" aria-hidden="true"><use href="#ic-arrow"/></svg></a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="workshop section" id="bottega" aria-labelledby="workshop-title">
+      <div class="wrap workshop-inner">
+        <figure class="workshop-figure">
+          <img src="assets/materiali.jpg" alt="Fogli di cuoio, punteruolo e filo da cucitura su un banco di legno" width="512" height="512" loading="lazy">
+          <figcaption>Materiali e attrezzi · Foto illustrativa</figcaption>
+        </figure>
+        <div class="workshop-copy">
+          <p class="kicker"><span></span>02 / La bottega</p>
+          <h2 id="workshop-title">Dal foglio<br> <em>all’ultimo punto.</em></h2>
+          <p>La passione per il fai da te parte da un foglio di pelle e da pochi attrezzi. Il lavoro prende forma un passaggio alla volta, seguendo lo spessore, la grana e la mano del materiale.</p>
+          <ol class="process">
+            <li><span>01</span><div><strong>Taglio</strong><p>Si traccia il modello e si ritagliano i pezzi.</p></div></li>
+            <li><span>02</span><div><strong>Cucitura</strong><p>Il filo unisce i lembi, punto dopo punto.</p></div></li>
+            <li><span>03</span><div><strong>Finitura</strong><p>Si levigano i bordi e si controllano i dettagli.</p></div></li>
+          </ol>
+        </div>
+      </div>
+    </section>
+
+    <section class="section contacts" id="contatti" aria-labelledby="contact-title">
+      <div class="wrap contact-panel">
+        <div>
+          <p class="kicker"><span></span>03 / Shop e contatti</p>
+          <h2 id="contact-title">Ci trovi su Vinted.</h2>
+          <p>Apri il profilo <strong>@alban323</strong> per vedere i pezzi in vendita. Per informazioni su misure, materiali e disponibilità, apri un annuncio e premi «Chiedi info».</p>
+        </div>
+        <div class="contact-actions">
+          <a class="button green" href="https://www.vinted.it/member/3124026092">Apri il profilo <svg class="icon" aria-hidden="true"><use href="#ic-external"/></svg></a>
+          <a class="text-link" id="contact-link" href="https://www.vinted.it/member/3124026092"><svg class="icon" aria-hidden="true"><use href="#ic-message"/></svg> <span>Scrivici su Vinted</span></a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <a class="brand" href="#inizio" aria-label="Cuoio e Pelle Fai da Tre, torna all’inizio">
+        <span class="brand-line" aria-hidden="true"><span class="brand-cuoio">cuoio</span><span class="brand-e">e</span><span class="brand-pelle">pelle</span></span>
+        <span class="brand-tag" aria-hidden="true">fai da tre</span>
+      </a>
+      <a class="text-link" href="#inizio">Torna su <svg class="icon up" aria-hidden="true"><use href="#ic-arrow"/></svg></a>
+    </div>
+    <div class="wrap footer-credits">
+      <p>© 2026 Elvora. Tutti i diritti riservati.</p>
+      <p>Sito creato da <a class="creator-name" href="https://elvoradigitalstudio.github.io/Elvora-Digital-Studio/" target="_blank" rel="noopener noreferrer" aria-label="Elvora, apri il sito in una nuova scheda">Elvora</a></p>
+    </div>
+  </footer>
+</body>
+</html>
