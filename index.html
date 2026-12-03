@@ -32,7 +32,7 @@
         <a href="#contatti">Contatti</a>
       </nav>
       <div class="audio-control">
-        <audio id="musica" src="assets/vida-loca.mp3" preload="auto" loop></audio>
+        <audio id="musica" src="assets/vida-loca.mp3" preload="auto" autoplay loop></audio>
         <button class="audio-button" id="audio-toggle" type="button" aria-label="Audio di sottofondo, Vida Loca" aria-pressed="false" hidden>
           <svg class="icon" aria-hidden="true"><use href="#ic-music"/></svg>
           <span id="audio-label" aria-hidden="true">Audio spento</span>
@@ -73,15 +73,15 @@
           </div>
           <div class="filters" aria-label="Filtra il catalogo" role="group" hidden>
             <button type="button" data-filter="tutti" aria-pressed="true">Tutti</button>
-            <button type="button" data-filter="foto" aria-pressed="false">Foto</button>
-            <button type="button" data-filter="video" aria-pressed="false">Video</button>
+            <button type="button" data-filter="borse" aria-pressed="false">Borse</button>
+            <button type="button" data-filter="accessori" aria-pressed="false">Accessori</button>
           </div>
         </div>
         <p class="visually-hidden" id="catalog-status" role="status"></p>
         <div class="product-grid" id="prodotti">
           <!-- Duplica una scheda per aggiungere un prodotto. Usa il link diretto
                del suo annuncio Vinted al posto di #contatti quando disponibile. -->
-          <article class="product" data-media="foto">
+          <article class="product" data-category="accessori">
             <div class="product-image">
               <img src="assets/pochette-bianca.png" alt="Pochette bianca lucida con chiusura a zip e cuciture a contrasto, su lino beige" width="1199" height="1312" loading="lazy">
               <span class="tag">Piccola pelletteria</span>
@@ -92,7 +92,7 @@
               <a class="text-link" href="#contatti" aria-label="Chiedi informazioni sulla Pochette Bianca">Chiedi informazioni <svg class="icon" aria-hidden="true"><use href="#ic-arrow"/></svg></a>
             </div>
           </article>
-          <article class="product" data-media="foto">
+          <article class="product" data-category="borse">
             <div class="product-image">
               <img src="assets/borsa-avorio.jpeg" alt="Borsa color avorio con doppi manici, bordo a fantasia rettile e rivetti dorati, su lino beige" width="1199" height="1312" loading="lazy">
               <span class="tag">Borse</span>
@@ -103,7 +103,7 @@
               <a class="text-link" href="#contatti" aria-label="Chiedi informazioni sulla Borsa Avorio">Chiedi informazioni</a>
             </div>
           </article>
-          <article class="product" data-media="foto">
+          <article class="product" data-category="borse">
             <div class="product-image">
               <img src="assets/borsa-rossa.jpeg" alt="Borsa rossa con doppi manici, tasca frontale con zip e chiusura superiore, su lino beige" width="1199" height="1312" loading="lazy">
               <span class="tag">Borse</span>
@@ -114,7 +114,7 @@
               <a class="text-link" href="#contatti" aria-label="Chiedi informazioni sulla Borsa Rossa">Chiedi informazioni</a>
             </div>
           </article>
-          <article class="product" data-media="foto">
+          <article class="product" data-category="borse">
             <div class="product-image">
               <img src="assets/borsa-miele.jpeg" alt="Borsa color miele con trama effetto coccodrillo, doppi manici e dettagli neri, su lino beige" width="1312" height="1199" loading="lazy">
               <span class="tag">Borse</span>
@@ -125,18 +125,37 @@
               <a class="text-link" href="#contatti" aria-label="Chiedi informazioni sulla Borsa Miele">Chiedi informazioni</a>
             </div>
           </article>
-          <article class="product product-video" data-media="video">
-            <div class="video-frame">
-              <video controls playsinline preload="none" poster="assets/finitura.jpg" src="assets/dal-banco.mp4" aria-label="Dal banco di lavoro, video illustrativo senza audio" aria-describedby="video-desc">
-                <a href="assets/dal-banco.mp4">Scarica il video illustrativo</a>
-              </video>
-              <p class="video-error" role="status" hidden>Video non disponibile.</p>
+          <article class="product" data-category="accessori">
+            <div class="product-image">
+              <img src="assets/accessori-effetto-serpente.png" alt="Accessori coordinati a fantasia serpente beige e nera, con bottoni dorati e portachiavi a cuore, su lino beige" width="1448" height="1086" loading="lazy">
+              <span class="tag">Accessori</span>
             </div>
             <div class="product-copy">
-              <p class="kicker"><span></span>Video illustrativo · 9 secondi</p>
-              <h3>Dal banco di lavoro</h3>
-              <p id="video-desc">Tre dettagli del mestiere: la scelta del cuoio, la cucitura a mano e la levigatura del bordo.</p>
-              <a class="text-link" href="#bottega">Scopri la lavorazione <svg class="icon" aria-hidden="true"><use href="#ic-arrow"/></svg></a>
+              <h3>Accessori Effetto Serpente</h3>
+              <p>Piccoli accessori coordinati nei toni del beige e del nero, con fantasia serpente, chiusure dorate e un portachiavi a cuore.</p>
+              <a class="text-link" href="#contatti" aria-label="Chiedi informazioni sugli Accessori Effetto Serpente">Chiedi informazioni</a>
+            </div>
+          </article>
+          <article class="product" data-category="borse">
+            <div class="product-image">
+              <img src="assets/borsa-rossa-frange.png" alt="Borsa rossa con manico rettangolare integrato e frange laterali rosse e marroni, su lino beige" width="1366" height="1152" loading="lazy">
+              <span class="tag">Borse</span>
+            </div>
+            <div class="product-copy">
+              <h3>Borsa Rossa con Frange</h3>
+              <p>Rosso intenso, manico rettangolare integrato e lunghe frange laterali nei toni del rosso e del marrone.</p>
+              <a class="text-link" href="#contatti" aria-label="Chiedi informazioni sulla Borsa Rossa con Frange">Chiedi informazioni</a>
+            </div>
+          </article>
+          <article class="product" data-category="borse">
+            <div class="product-image">
+              <img src="assets/borsa-nera-frange.png" alt="Borsa nera con manico rettangolare integrato e lunghe frange laterali, su lino beige" width="1199" height="1312" loading="lazy">
+              <span class="tag">Borse</span>
+            </div>
+            <div class="product-copy">
+              <h3>Borsa Nera con Frange</h3>
+              <p>Nero e grana in rilievo, con manico rettangolare integrato e frange laterali che accompagnano il profilo della borsa.</p>
+              <a class="text-link" href="#contatti" aria-label="Chiedi informazioni sulla Borsa Nera con Frange">Chiedi informazioni</a>
             </div>
           </article>
         </div>
