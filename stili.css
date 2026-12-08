@@ -242,3 +242,34 @@ a.creator-name:hover { color: var(--cuoio); }
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
 }
+
+/* Natale: prezzi in evidenza e fascia festiva. */
+.product-copy p.product-price {
+  align-self: flex-start;
+  display: inline-flex;
+  align-items: center;
+  min-height: 3rem;
+  padding: .55rem 1rem;
+  border: 1px solid #d5bb87;
+  border-radius: .35rem;
+  background: #234b41;
+  color: #fff3da;
+  font-size: 1.8rem;
+  font-weight: 700;
+  box-shadow: 0 3px 0 #c6a86a33;
+}
+.product-copy p.product-price--request {
+  background: transparent;
+  border-color: var(--bordo);
+  color: var(--secondario);
+  font-size: .875rem;
+  box-shadow: none;
+}
+.holiday-strip {
+  padding: .9rem 1.25rem;
+  background: linear-gradient(110deg, #17392f, #295647 50%, #17392f);
+  border-bottom: 2px solid #bd9a57;
+  color: #fff4dc;
+}
+.holiday-strip strong { font-family: var(--serif); font-size: 1.2rem; font-weight: 500; }
+.holiday-strip > span { font-size: .875rem; }
